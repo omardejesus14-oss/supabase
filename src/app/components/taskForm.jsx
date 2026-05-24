@@ -2,6 +2,7 @@
 
 import { useState, useRef,  } from "react";
 import { createClient } from "../utils/supabase/client";
+import  LogoutButton  from "./login-out";
 
 export default function TaskForm() {
 
@@ -95,7 +96,8 @@ export default function TaskForm() {
 
  
     return (
-       <div className="flex flex-col gap-4 w-full justify-center items-center py-10 bg-slate-50 font-sans">
+       <div className=" relative flex flex-col gap-4 w-full justify-center items-center py-10 bg-slate-50 font-sans">
+        <LogoutButton className="absolute top-4 right-4" />
     
     <form onSubmit={(e) => {
         e.preventDefault();
